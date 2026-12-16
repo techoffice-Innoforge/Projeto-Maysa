@@ -18,9 +18,9 @@ export default function HomeFaq() {
       </FaqItem>
       <FaqItem question="Como posso comprar o livro?">
         <p>
-          A Maysa divulga a compra pela loja da Editora DSOP. Você pode acessar
-          a página do livro neste site e seguir para a editora, onde estão as
-          condições atuais de compra e entrega.
+          Na seção do livro, você pode perguntar à Maysa pelo WhatsApp se há um
+          exemplar físico autografado disponível. Também pode comprar diretamente
+          na loja da Editora DSOP, onde estão as condições de compra e entrega.
         </p>
       </FaqItem>
       <FaqItem question="Como solicito uma palestra ou treinamento?">

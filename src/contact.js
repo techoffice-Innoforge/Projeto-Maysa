@@ -12,7 +12,7 @@ const messages = {
   escola:
     'Olá, Maysa! Gostaria de conversar sobre educação financeira para a nossa escola.',
   livro:
-    'Olá, Maysa! Gostaria de saber sobre exemplares do livro Há Luz no Fim das Contas.',
+    'Olá, Maysa! Gostaria de saber se há exemplar físico autografado do livro Há Luz no Fim das Contas disponível.',
 };
 
 export function getWhatsAppContact(topic) {

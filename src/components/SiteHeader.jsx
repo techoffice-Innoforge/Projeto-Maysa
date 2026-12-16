@@ -33,11 +33,7 @@ export default function SiteHeader({ bookPage }) {
           <a href={home + '#sobre'} onClick={closeMenu}>
             Sobre Maysa
           </a>
-          <a
-            href="livro.html"
-            aria-current={bookPage ? 'page' : undefined}
-            onClick={closeMenu}
-          >
+          <a href={home + '#livro'} onClick={closeMenu}>
             Comprar o livro
           </a>
           <a href={home + '#contato'} onClick={closeMenu}>

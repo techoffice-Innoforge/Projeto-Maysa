@@ -1,5 +1,6 @@
 import { publisherUrl } from '../../links';
 import BookPhoto from '../../components/BookPhoto';
+import { ContactButton } from '../../components/ContactDialog';
 
 export default function BookHighlight() {
   return (
@@ -28,16 +29,16 @@ export default function BookHighlight() {
             Livro, da ABEFIN, com organização da Editora DSOP.
           </p>
           <div className="actions">
-            <a className="button" href="livro.html">
-              Conhecer e comprar <span aria-hidden="true">→</span>
-            </a>
+            <ContactButton className="button" topic="livro">
+              Consultar exemplar autografado com Maysa
+            </ContactButton>
             <a
               className="text-link"
               href={publisherUrl}
               target="_blank"
               rel="noopener noreferrer"
             >
-              Ver na editora ↗
+              Comprar na Editora DSOP <span aria-hidden="true">↗</span>
             </a>
           </div>
           <p className="book-note">

@@ -5,22 +5,9 @@ import {
   useRef,
   useState,
 } from 'react';
+import { getWhatsAppContact } from '../contact';
 
 const ContactContext = createContext(null);
-const messages = {
-  consultoria:
-    'Olá, Maysa! Conheci seu trabalho pelo site Finanças de Pais para Filhos e gostaria de saber mais sobre seus serviços de consultoria financeira.',
-  mentoria:
-    'Olá, Maysa! Gostaria de conhecer a mentoria financeira pessoal e familiar.',
-  palestra:
-    'Olá, Maysa! Gostaria de solicitar uma proposta de palestra ou treinamento para minha organização.',
-  escola:
-    'Olá, Maysa! Gostaria de conversar sobre educação financeira para a nossa escola.',
-  livro:
-    'Olá, Maysa! Gostaria de saber sobre exemplares do livro Há Luz no Fim das Contas.',
-  geral:
-    'Olá, Maysa! Conheci o Finanças de Pais para Filhos e gostaria de conversar.',
-};
 
 export function ContactButton({ topic, children, ...props }) {
   const openContact = useContext(ContactContext);
@@ -33,8 +20,7 @@ export function ContactButton({ topic, children, ...props }) {
 
 export function ContactProvider({ children }) {
   const [contact, setContact] = useState(null);
-  const openContact = (topic) =>
-    setContact({ message: messages[topic] ?? messages.geral });
+  const openContact = (topic) => setContact(getWhatsAppContact(topic));
   return (
     <ContactContext.Provider value={openContact}>
       {children}
@@ -45,10 +31,6 @@ export function ContactProvider({ children }) {
 
 function ContactDialog({ contact }) {
   const dialogRef = useRef(null);
-  const message = contact?.message;
-  const whatsappUrl = message
-    ? 'https://wa.me/5585988221375?text=' + encodeURIComponent(message)
-    : undefined;
 
   useLayoutEffect(() => {
     if (contact) dialogRef.current.showModal();
@@ -86,13 +68,13 @@ function ContactDialog({ contact }) {
       </button>
       <p className="eyebrow">Fale com Maysa</p>
       <h2 id="contact-title">Vamos abrir o WhatsApp?</h2>
-      <p id="contact-message">{message}</p>
+      <p id="contact-message">{contact?.message}</p>
       <p>Você poderá revisar a mensagem antes de enviar.</p>
       <div className="dialog-actions">
         <a
           className="button"
           id="whatsapp-link"
-          href={whatsappUrl}
+          href={contact?.url}
           target="_blank"
           rel="noopener noreferrer"
         >

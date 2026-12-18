@@ -1,9 +1,11 @@
-import { instagramUrl } from '../../links';
+import InstagramLink from '../../components/InstagramLink';
 export default function AboutMaysa() {
   return (
     <section className="section wrap about" id="sobre">
+      <p className="eyebrow">Quem está com você</p>
+      <img src="assets/maysa-retrato.jpg" width="1080" height="1080"
+        loading="lazy" alt="Maysa Lima sorrindo, de blazer vinho" />
       <div>
-        <p className="eyebrow">Quem está com você</p>
         <h2>Prazer, Maysa.</h2>
         <p>
           Sou a criadora do Finanças de Pais para Filhos, mentora financeira e
@@ -22,32 +24,8 @@ export default function AboutMaysa() {
         <p className="quote">
           Cuidar da nossa relação com o dinheiro também é ensinar pelo exemplo.
         </p>
-        <a
-          className="text-link"
-          href={instagramUrl}
-          target="_blank"
-          rel="noopener noreferrer"
-          style={{ marginTop: 28 }}
-        >
-          Acompanhe meu trabalho ↗
-        </a>
+        <InstagramLink />
       </div>
-      <figure className="event">
-        <div className="event-crop">
-          <img
-            src="assets/maysa-palestra.webp"
-            width="1440"
-            height="1440"
-            loading="lazy"
-            alt="Registro publicado por Maysa da palestra Finanças Pessoal e Empresarial na Symphonie"
-          />
-        </div>
-        <figcaption>
-          Conhecimento compartilhado.
-          <br />
-          Palestra Finanças Pessoal e Empresarial · Symphonie.
-        </figcaption>
-      </figure>
     </section>
   );
 }

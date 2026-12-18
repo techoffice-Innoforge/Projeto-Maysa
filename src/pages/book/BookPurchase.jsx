@@ -1,5 +1,4 @@
-import { publisherUrl } from '../../links';
-import { ContactButton } from '../../components/ContactDialog';
+import BookActions from '../../components/BookActions';
 
 export default function BookPurchase() {
   return (
@@ -23,22 +22,7 @@ export default function BookPurchase() {
             De Superendividado
             <br />a Investidor
           </h3>
-          <p>Compra pela loja da Editora DSOP, canal divulgado pela Maysa.</p>
-          <a
-            className="button"
-            href={publisherUrl}
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Comprar na editora ↗
-          </a>
-          <p className="purchase-conditions">
-            Consulte preço, disponibilidade, frete, prazo e formas de pagamento
-            diretamente na loja.
-          </p>
-          <ContactButton className="text-link purchase-question" topic="livro">
-            Prefiro falar com a Maysa ↗
-          </ContactButton>
+          <BookActions />
         </div>
       </div>
     </section>

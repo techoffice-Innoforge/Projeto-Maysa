@@ -1,5 +1,5 @@
 import Brand from './Brand';
-import { instagramUrl } from '../links';
+import InstagramLink from './InstagramLink';
 
 export default function SiteFooter({ bookPage }) {
   return (
@@ -18,11 +18,9 @@ export default function SiteFooter({ bookPage }) {
               <br />
               Fortaleza, Ceará · Atendimento online
             </p>
-            <a href={instagramUrl} target="_blank" rel="noopener noreferrer">
-              Instagram ↗
-            </a>
           </>
         )}
+        <InstagramLink />
       </div>
     </footer>
   );

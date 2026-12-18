@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import Brand from './Brand';
-import { ContactButton } from './ContactDialog';
+import { ContactButton } from './ContactButton';
 
 export default function SiteHeader({ bookPage }) {
   const [menuOpen, setMenuOpen] = useState(false);

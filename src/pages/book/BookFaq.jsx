@@ -1,4 +1,4 @@
-import { ContactButton } from '../../components/ContactDialog';
+import { ContactButton } from '../../components/ContactButton';
 import { Faq, FaqItem } from '../../components/Faq';
 
 export default function BookFaq() {
@@ -22,21 +22,21 @@ export default function BookFaq() {
       </FaqItem>
       <FaqItem question="Onde concluo minha compra?">
         <p>
-          O botão de compra direciona à loja da Editora DSOP. Lá você consulta
+          “Comprar na Editora” direciona à loja da Editora DSOP. Lá você consulta
           as condições atuais e conclui o pedido com a editora.
         </p>
       </FaqItem>
       <FaqItem question="Posso comprar diretamente com Maysa?">
         <p>
-          Converse com ela para verificar se há exemplares disponíveis para
-          venda direta e combinar pagamento, entrega ou retirada.
+          Use “Comprar com a Autora” para consultar pelo WhatsApp se há
+          exemplar físico autografado disponível.
         </p>
         <ContactButton
           className="button light"
           style={{ marginTop: 20 }}
           topic="livro"
         >
-          Consultar exemplares com Maysa ↗
+          Comprar com a Autora
         </ContactButton>
       </FaqItem>
       <FaqItem question="Quando o livro foi lançado?">

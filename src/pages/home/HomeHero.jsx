@@ -40,10 +40,10 @@ export default function HomeHero({ onSelectService }) {
         </div>
         <figure className="portrait">
           <img
-            src="assets/maysa-retrato.jpg"
-            alt="Maysa Lima sorrindo, em retrato profissional com blazer vinho"
-            width="1080"
-            height="1080"
+            src="assets/maysa-livro.webp"
+            alt="Maysa Lima sorrindo enquanto autografa o livro"
+            width="1440"
+            height="1920"
             fetchPriority="high"
           />
           <figcaption>

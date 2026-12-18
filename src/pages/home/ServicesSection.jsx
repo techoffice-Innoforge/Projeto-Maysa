@@ -1,4 +1,5 @@
-import { ContactButton } from '../../components/ContactDialog';
+import { mentoringFormUrl } from '../../links';
+import { ContactButton } from '../../components/ContactButton';
 import { ServicePanel, ServiceTabs } from './ServiceTabs';
 
 export default function ServicesSection({
@@ -33,8 +34,6 @@ export default function ServicesSection({
           <h3 className="service-title">
             Organizar as finanças também é cuidar dos seus planos.
           </h3>
-        </div>
-        <div>
           <p>
             Um acompanhamento pessoal ou em família para olhar para sua relação
             com o dinheiro, alinhar objetivos e construir um planejamento que
@@ -45,6 +44,8 @@ export default function ServicesSection({
             <li>Alinhamento de sonhos e prioridades.</li>
             <li>Escolhas conscientes e planejamento financeiro.</li>
           </ul>
+        </div>
+        <div>
           <div className="service-side">
             <p className="eyebrow">Como funciona</p>
             <p>
@@ -54,10 +55,18 @@ export default function ServicesSection({
               atual.
             </p>
           </div>
-          <div className="actions" style={{ marginTop: 28 }}>
+          <div className="actions">
             <ContactButton className="button" topic="mentoria">
               Conversar sobre mentoria ↗
             </ContactButton>
+            <a
+              className="button light"
+              href={mentoringFormUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Formulário de mentoria
+            </a>
           </div>
         </div>
       </ServicePanel>
@@ -67,8 +76,6 @@ export default function ServicesSection({
           <h3 className="service-title">
             Educação financeira que aproxima conhecimento e cotidiano.
           </h3>
-        </div>
-        <div>
           <p>
             Conversas sobre finanças pessoais e empresariais para equipes e
             organizações, com tema e formato alinhados à realidade do público.
@@ -78,6 +85,24 @@ export default function ServicesSection({
             <li>Treinamentos para equipes.</li>
             <li>Consultoria e orientação conforme a necessidade.</li>
           </ul>
+          <figure className="event">
+            <div className="event-crop">
+              <img
+                src="assets/maysa-palestra.webp"
+                width="1440"
+                height="1440"
+                loading="lazy"
+                alt="Registro publicado por Maysa da palestra Finanças Pessoal e Empresarial na Symphonie"
+              />
+            </div>
+            <figcaption>
+              Conhecimento compartilhado.
+              <br />
+              Palestra Finanças Pessoal e Empresarial · Symphonie.
+            </figcaption>
+          </figure>
+        </div>
+        <div>
           <div className="service-side">
             <p className="eyebrow">Vamos preparar sua proposta</p>
             <p>
@@ -101,8 +126,6 @@ export default function ServicesSection({
           <h3 className="service-title">
             O aprendizado financeiro começa nas pequenas escolhas.
           </h3>
-        </div>
-        <div>
           <p>
             Uma conversa para aproximar escola e família da educação financeira
             e do exemplo que oferecemos às próximas gerações.
@@ -112,6 +135,8 @@ export default function ServicesSection({
             <li>Educação financeira no contexto familiar.</li>
             <li>Temas e linguagem a definir com a instituição.</li>
           </ul>
+        </div>
+        <div>
           <div className="service-side">
             <p className="eyebrow">Qual é o seu contexto?</p>
             <p>

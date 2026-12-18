@@ -1,4 +1,4 @@
-import { ContactButton } from '../../components/ContactDialog';
+import { ContactButton } from '../../components/ContactButton';
 
 export default function ContactSection() {
   return (
